@@ -10,7 +10,7 @@ function index()
 		return
 	end
 
-	entry({"admin", "services", "kodexplorer"}, cbi("kodexplorer/settings"), _("KodExplorer"), 50).dependent = true
+	entry({"admin", "services", "kodexplorer"}, cbi("kodexplorer/settings"), _("KodExplorer"), 55).dependent = true
 	entry({"admin", "services", "kodexplorer", "check"}, call("action_check")).leaf = true
 	entry({"admin", "services", "kodexplorer", "download"}, call("action_download")).leaf = true
 	entry({"admin", "services", "kodexplorer", "status"}, call("act_status")).leaf = true
