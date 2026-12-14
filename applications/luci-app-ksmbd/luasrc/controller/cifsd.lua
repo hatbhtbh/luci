@@ -7,6 +7,5 @@ function index()
 		return
 	end
 
-	entry({"admin", "nas"}, firstchild(), "NAS", 44).dependent = false
-	entry({"admin", "nas", "cifsd"}, cbi("cifsd"), _("Network Shares")).dependent = true
+	entry({"admin", "services", "cifsd"}, cbi("cifsd"), _("Network Shares")).dependent = true
 end
