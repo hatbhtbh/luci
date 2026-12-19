@@ -250,6 +250,7 @@ o = s:taboption(
 )
 o.rows = 15
 o.wrap = "off"
+o:depends("use_config_file", "1")
 function o.cfgvalue()
 	return fs.readfile("/etc/rtp2httpd.conf") or ""
 end
